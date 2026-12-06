@@ -8,8 +8,9 @@
     },
     "scripts": {
         "build": "now-sdk build",
-        "deploy": "now-sdk install",
+        "deploy": "now-sdk install --auth jtiws",
         "transform": "now-sdk transform",
+        "pull": "now-sdk transform --auth jtiws",
         "types": "now-sdk dependencies"
     },
     "devDependencies": {
